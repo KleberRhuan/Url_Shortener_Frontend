@@ -111,7 +111,7 @@ export function CreateLinkForm({ onSuccess }: Readonly<CreateLinkFormProps>) {
             variant="ghost"
             className="w-full flex items-center justify-between p-4 hover:bg-slate-700/50 rounded-xl transition-all group"
           >
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 cursor-pointer">
               <Settings2 className="h-5 w-5 text-slate-300 group-hover:text-purple-400 transition-colors" />
               <span className="font-semibold text-slate-200">
                 Opções Avançadas
