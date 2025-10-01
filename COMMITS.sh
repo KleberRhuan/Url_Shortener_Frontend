@@ -103,31 +103,18 @@ git commit -m "style(layout): atualiza footer com informações do desenvolvedor
 - Layout limpo com espaçamento entre linhas"
 
 # ============================================
-# 7. DOCUMENTAÇÃO - README e Apresentação
+# 7. DOCUMENTAÇÃO - README
 # ============================================
-echo "📦 Commit 7/7: Documentação - README e Guia de Apresentação"
+echo "📦 Commit 7/7: Documentação - README atualizado"
 git add README.md
-git add APRESENTACAO.md
-git commit -m "docs: adiciona documentação completa do projeto
+git commit -m "docs: atualiza documentação do projeto
 
-README.md:
 - Adiciona seção de Destaques com principais features
 - Reorganiza Stack Tecnológica por categoria
 - Documenta Design System (cores, animações, componentes)
 - Explica implementação de visualização de dados (Recharts)
 - Detalha arquitetura feature-based com vantagens
-- Atualiza informações do autor e agradecimentos
-
-APRESENTACAO.md (novo):
-- Guia completo para apresentação do projeto
-- Explicação detalhada do design system
-- Como foi implementado o background animado
-- Por que Recharts foi escolhido e como foi usado
-- Stack técnica completa em tabela
-- Exemplos de código dos componentes principais
-- Pontos de destaque para apresentação
-- Perguntas frequentes com respostas técnicas
-- Métricas do projeto"
+- Atualiza informações do autor e agradecimentos"
 
 # ============================================
 # COMMIT FINAL - Adiciona arquivos restantes

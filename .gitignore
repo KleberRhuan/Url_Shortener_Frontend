@@ -29,4 +29,6 @@ dist-ssr
 
 # Testing
 coverage
-!/APRESENTACAO.md
+
+# Documentation
+APRESENTACAO.md
