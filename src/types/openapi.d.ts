@@ -94,3 +94,16 @@ export interface Page<T> {
 export interface HealthResponse {
   status: string
 }
+
+export interface RankedLink {
+  code: string
+  shortUrl: string
+  longUrl: string
+  totalClicks: number
+  createdAt: string
+}
+
+export interface RankingResponse {
+  links: RankedLink[]
+  total: number
+}

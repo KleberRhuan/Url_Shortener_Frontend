@@ -1,12 +1,13 @@
 import { Link, useLocation } from 'react-router-dom'
 import { useState } from 'react'
-import { Link as LinkIcon, Menu, X, Activity, BarChart3, Home } from 'lucide-react'
+import { Link as LinkIcon, Menu, X, Activity, BarChart3, Home, Trophy } from 'lucide-react'
 import { Button } from './ui/button'
 import { cn } from '@/lib/utils'
 
 const navigation = [
   { name: 'Início', href: '/', icon: Home },
   { name: 'Estatísticas', href: '/stats', icon: BarChart3 },
+  { name: 'Ranking', href: '/ranking', icon: Trophy },
   { name: 'Health', href: '/health', icon: Activity },
 ]
 

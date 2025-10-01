@@ -1,6 +1,6 @@
 import { useQuery, type UseQueryOptions } from '@tanstack/react-query'
 import { api } from '@/lib/axios'
-import type { LinkStatsResponse } from '@/types/openapi'
+import type { LinkStatsResponse, RankingResponse } from '@/types/openapi'
 
 export const useGetLinkStats = (code: string) => {
   return useQuery({
@@ -24,5 +24,17 @@ export const useLinkStats = (
       return response.data
     },
     ...options,
+  })
+}
+
+export const useGetRanking = (limit: number = 10) => {
+  return useQuery({
+    queryKey: ['ranking', limit],
+    queryFn: async () => {
+      const response = await api.get<RankingResponse>('/api/v1/links/top', {
+        params: { limit },
+      })
+      return response.data
+    },
   })
 }
